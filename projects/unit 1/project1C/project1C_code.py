@@ -38,7 +38,7 @@ def add_itemGROK():
 
 if lives == ('yes', 'y', 'Y', 'YES') :
     lives = True
-else: lives = True
+else: lives = False
 
 if lives == True and float(height) < 5.0 :
     print ( 'your character is alive and short' )
