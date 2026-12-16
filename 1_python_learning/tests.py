@@ -39,13 +39,10 @@ def removehealth(qwertyuiop):
 
 healthtoremove = removehealth(health)
 print(healthtoremove)
-# health = health - healthtoremove
-# print(health)
+health = health - healthtoremove
+print(health)
 
 def createlog(letter):
    
    create log.txt
 
-w:
-   move forward
-   ceatelog("W")
