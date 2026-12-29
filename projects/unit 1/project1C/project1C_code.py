@@ -1,7 +1,7 @@
 # TODO: make an inventory with at least one item and an append. later, copy code into new file and plant 3 bugs
 
 
-inv = {'rat':1 , 'ipad':0 , 'hope':0 , 'grok':0 }
+inv = {'rat':0 , 'ipad':0 , 'hope':0 , 'grok':0 }
 
 
 name = input('what is your character name? ')
@@ -41,6 +41,10 @@ if lives == True :
     print ( 'welcome, ' + name + '!' )
 
 gameleave()
-itmtoadd = input('would you like to add an item? (press enter to cancel). ')
-ADDITM(itmtoadd)
+#itmtoadd = input('would you like to add an item? (press enter to cancel). ')
+#ADDITM(itmtoadd)
+
+
+ADDITM(input('would you like to add an item? (press enter to cancel). '))
+
 print (inv)
